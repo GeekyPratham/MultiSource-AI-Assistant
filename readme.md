@@ -1,4 +1,4 @@
-# 🔎 InsightAgent AI
+# 🔎 Agent AI
 
 An advanced **AI-powered research assistant** built using LangChain, Groq LLMs, Retrieval-Augmented Generation (RAG), and dynamic tool orchestration.
 
